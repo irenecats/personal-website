@@ -1,11 +1,12 @@
 "use client";
 import { useTranslations } from "next-intl";
-import DecorativeBgHeroBt from "../components/decoration/decorative-bg-hero-bt";
-import DecorativeSeparator from "../components/decoration/decorative-separator";
-import PageSection from "../components/page-section";
-import ScrollableGallery from "../components/project-gallery/scrollable-gallery";
-import RocketGraphic from "../components/rocket-graphic";
-import ArrowDownSvg from "../components/svgs/arrow-down-svg";
+import DecorativeBgHeroBt from "../components/decoration/DecorativeBgHeroBt";
+import DecorativeSeparator from "../components/decoration/DecorativeSeparator";
+import PageSection from "../components/PageSection";
+import ScrollableGallery from "../components/project-gallery/ScrollableGallery";
+import RocketGraphic from "../components/RocketGraphic";
+import ArrowDownSvg from "../components/svgs/ArrowDown";
+
 
 export default function Home() {
   const heroText = useTranslations("Hero");

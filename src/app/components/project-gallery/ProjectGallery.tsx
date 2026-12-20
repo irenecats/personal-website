@@ -1,11 +1,11 @@
 "use client";
-import { Project, projectList } from "../../static-info/projectList";
+import { Project, projectList } from "../../const/ProjectList";
 import { useRef, useEffect, memo } from "react";
-import style from "./project-gallery.module.css";
-import ProjectDescription from "./project-description";
-import StarSeparator from "../svgs/star-separator-svg";
+import style from "./ProjectGallery.module.css";
+import ProjectDescription from "./ProjectDescription";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
+import StarSeparator from "../svgs/StarSeparator";
 
 export default memo(ProjectGallery);
 

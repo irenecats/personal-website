@@ -1,6 +1,7 @@
 interface Props {
   className: string;
 }
+
 export default function EmailSvg({ className }: Props) {
   return (
     <svg

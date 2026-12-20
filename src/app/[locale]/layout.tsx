@@ -1,14 +1,14 @@
 import { Metadata } from "next";
-import DecorativeBgHeroTp from "../components/decoration/decorative-bg-hero-tp";
-import Footer from "../components/footer";
-import InteractiveBackground from "../components/interactive-bg";
-import NavLink from "../components/navbar/nav-link";
-import NavBar from "../components/navbar/navbar";
+import DecorativeBgHeroTp from "../components/decoration/DecorativeBgHeroTp";
+import Footer from "../components/Footer";
+import NavLink from "../components/navbar/NavLink";
+import NavBar from "../components/navbar/Navbar";
 import "./global.css";
 import { Inter, Diphylleia } from "next/font/google";
-import Providers from "./providers";
-import { localeOptions } from "../static-info/localeOptions";
-import LocaleSwitcher from "../components/locale-switcher";
+import Providers from "./Providers";
+import { localeOptions } from "../const/LocaleOptions";
+import LocaleSwitcher from "../components/LocaleSwitcher";
+import { ExpandableButton } from "../components/buttons/ExpandableButton";
 
 // ---- METADATA
 export const metadata: Metadata = {
@@ -53,7 +53,8 @@ export default async function RootLayout({
         className={`antialiased bg-[#071a45] text-[#dadfe2] overflow-x-clip`}
       >
         <Providers messages={messages} locale={locale}>
-          <InteractiveBackground />
+          {/*<InteractiveBackground />*/}
+          <ExpandableButton />
           <DecorativeBgHeroTp />
           <NavBar>
             <NavLink title="about" href="#about" />

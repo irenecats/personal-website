@@ -1,6 +1,6 @@
 import { Children, ReactNode } from "react";
-import styles from "./navbar.module.css";
-import StarSeparator from "../svgs/star-separator-svg";
+import styles from "./Navbar.module.css";
+import StarSeparator from "../svgs/StarSeparator";
 
 interface NavBarProps {
   children?: ReactNode | ReactNode[];

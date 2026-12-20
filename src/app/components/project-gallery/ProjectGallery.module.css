@@ -24,9 +24,9 @@
 }
 
 .selected {
-  border: #dadfe2 solid 3px;
+  border: var(--color-brand-gray-200) solid 3px;
   border-radius: 25px;
-  background-color: rgba(7, 26, 69, 0.5);
+  background-color: color-mix(in srgb, var(--color-brand-blue-950) 50%, transparent);
   padding-block: 0.75em;
   &.title {
     font-weight: 500;
@@ -75,7 +75,7 @@
 
 .selectedProject {
   position: relative;
-  filter: drop-shadow(0 0 25px #dadfe262);
+  filter: drop-shadow(0 0 25px color-mix(in srgb, var(--color-brand-gray-200) 38%, transparent));
 }
 
 /* previous projects on the list */
@@ -96,7 +96,7 @@
 }
 
 .image {
-  border: solid 4px #dadfe2;
+  border: solid 4px var(--color-brand-gray-200);
 }
 
 .tagFooter {
@@ -108,7 +108,7 @@
 }
 
 .tag {
-  border: solid 3px #dadfe2;
+  border: solid 3px var(--color-brand-gray-200);
   border-radius: 30px;
   padding: 0.25rem 1rem;
   min-width: 4rem;
@@ -193,7 +193,7 @@
   .selectedProject ~ .projectCard {
     bottom: -10px;
     .descriptionPc {
-      background-color: #dadfe262;
+      background-color: color-mix(in srgb, var(--color-brand-gray-200) 38%, transparent);
     }
   }
 }

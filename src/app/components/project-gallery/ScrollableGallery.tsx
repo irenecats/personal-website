@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
-import { projectList } from "../../static-info/projectList";
-import ProjectGallery from "./project-gallery";
+import { projectList } from "../../const/ProjectList";
+import ProjectGallery from "./ProjectGallery";
 
 export default function ScrollableGallery() {
   const parentRef = useRef<HTMLDivElement>(null);
@@ -20,7 +20,7 @@ export default function ScrollableGallery() {
         });
       }
     },
-    [parentRef]
+    [parentRef],
   );
 
   //Gets parent height in pixels - should change one time
@@ -54,7 +54,7 @@ export default function ScrollableGallery() {
         selectedProyect = projectList.length - 1;
       } else {
         selectedProyect = Math.floor(
-          Math.abs(parentToTop / sectionHeight.current)
+          Math.abs(parentToTop / sectionHeight.current),
         );
         selectedProyect = Math.min(selectedProyect, projectList.length - 1);
       }

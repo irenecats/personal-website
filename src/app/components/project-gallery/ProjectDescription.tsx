@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
-import { Project } from "../../static-info/projectList";
-import style from "./project-gallery.module.css";
+import { Project } from "../../const/ProjectList";
+import style from "./ProjectGallery.module.css";
 
 interface Props {
   project: Project | undefined;

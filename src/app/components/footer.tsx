@@ -1,5 +1,5 @@
-import DecorativeFooter from "./decoration/decorative-footer";
-import SocialLink, { SocialEnum } from "./social-link";
+import DecorativeFooter from "./decoration/DecorativeFooter";
+import SocialLink, { SocialEnum } from "./SocialLink";
 
 interface Props {
   idElement?: string;

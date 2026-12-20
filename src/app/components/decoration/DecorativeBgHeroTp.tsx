@@ -1,7 +1,7 @@
 "use client";
 import { useRef } from "react";
-import style from "./decorative-bg.module.css";
-import useRandomDelayAnimation from "./delay-animation";
+import style from "./DecorativeBg.module.css";
+import useRandomDelayAnimation from "./DelayAnimation";
 
 export default function DecorativeBgHeroTp() {
   const classes = `${style.Htop} ${style.vector} `;

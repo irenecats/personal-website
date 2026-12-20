@@ -1,5 +1,5 @@
 import ElementInView from "./ElementInView";
-import styles from "./rocket-graphic.module.css";
+import styles from "./RocketGraphic.module.css";
 
 export default function RocketGraphic() {
   return (
@@ -45,7 +45,7 @@ export default function RocketGraphic() {
         <path id="SecondStep" d="M179 560.5H802.5" />
         <path id="StartStep" d="M131 776.5H581.5" />
         <text
-          className="fill-[#dadfe2] text-2xl font-semibold align-middle"
+          className="fill-brand-gray-200 text-2xl font-semibold align-middle"
           style={{ textAnchor: "middle" }}
         >
           <textPath
