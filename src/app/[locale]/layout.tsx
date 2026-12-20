@@ -1,6 +1,5 @@
-import { Metadata } from "next";
+import type { Metadata } from "next/types";
 import DecorativeBgHeroTp from "../components/decoration/DecorativeBgHeroTp";
-import Footer from "../components/Footer";
 import NavLink from "../components/navbar/NavLink";
 import NavBar from "../components/navbar/Navbar";
 import "./global.css";
@@ -9,6 +8,7 @@ import Providers from "./Providers";
 import { localeOptions } from "../const/LocaleOptions";
 import LocaleSwitcher from "../components/LocaleSwitcher";
 import { ExpandableButton } from "../components/buttons/ExpandableButton";
+import Footer from "../components/footer";
 
 // ---- METADATA
 export const metadata: Metadata = {
@@ -49,9 +49,7 @@ export default async function RootLayout({
 
   return (
     <html lang={locale} className={`${inter.variable} ${diphylleia.variable}`}>
-      <body
-        className="antialiased bg-brand-blue-950 text-brand-gray-200 overflow-x-clip"
-      >
+      <body className="antialiased bg-background text-foreground overflow-x-clip">
         <Providers messages={messages} locale={locale}>
           {/*<InteractiveBackground />*/}
           <ExpandableButton />

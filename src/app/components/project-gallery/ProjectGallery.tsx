@@ -67,12 +67,12 @@ function ProjectGallery({ selectedItem, handleClick }: Props) {
                     (index == selectedItem && `${style.selectedProject}`)
                   }
                 >
-                  <div className={`${style.descriptionPc} rounded initHidden`}>
+                  <div className={`${style.descriptionPc} rounded-sm initHidden`}>
                     <ProjectDescription project={project} isHidden={true} />
                   </div>
                   <Image
                     src={project.imageRef}
-                    className={`${style.image} w-full rounded aspect-video object-cover`}
+                    className={`${style.image} w-full rounded-sm aspect-video object-cover`}
                     width="800"
                     height="450"
                     alt={projectInfo(projectImgAlt)}

@@ -8,12 +8,14 @@ export default function useRandomDelayAnimation(
   animationClass: string,
 ) {
   useEffect(() => {
-    if (reference.current) {
-      for (const child of reference.current?.childNodes) {
-        const elem = child as HTMLElement;
-        elem.style.animationDelay = randomInteger(minDelay, maxDelay) + "ms";
-        elem.classList.add(animationClass);
-      }
+    const svg = reference.current;
+    if (!svg) return;
+
+    for (const child of svg.children) {
+      if (!(child instanceof SVGElement)) continue;
+      // eslint-disable-next-line react-hooks/immutability -- DOM updates happen only inside this effect.
+      child.style.animationDelay = `${randomInteger(minDelay, maxDelay)}ms`;
+      child.classList.add(animationClass);
     }
   }, [animationClass, maxDelay, minDelay, reference]);
 }

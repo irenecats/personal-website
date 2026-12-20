@@ -12,11 +12,11 @@
 }
 
 .rocket {
-  fill: var(--color-brand-gray-200);
+  fill: var(--color-gray-200);
 }
 
 .circle {
-  fill: var(--color-brand-gray-200);
+  fill: var(--color-gray-200);
   transform-box: fill-box;
   transform-origin: center;
   opacity: 0;
@@ -24,7 +24,7 @@
 
 .textPath {
   text-anchor: middle;
-  fill: var(--color-brand-gray-200);
+  fill: var(--color-gray-200);
   font-weight: 600;
   font-size: 1.5rem;
 }
@@ -34,7 +34,7 @@
 }
 
 .rocketPath {
-  stroke: var(--color-brand-gray-200);
+  stroke: var(--color-gray-200);
   stroke-dasharray: 700;
   stroke-dashoffset: 700;
 }

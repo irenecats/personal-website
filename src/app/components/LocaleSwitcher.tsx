@@ -16,7 +16,7 @@ export default function LocaleSwitcher() {
 
   return (
     <button
-      className="fixed bottom-4 right-4 z-10 h-9 w-9 rounded-full border-2 border-brand-blue-950 bg-brand-gray-200 text-[0.85rem] font-bold uppercase text-brand-blue-950 min-[820px]:h-12 min-[820px]:w-12 min-[820px]:text-base"
+      className="fixed bottom-4 right-4 z-10 h-9 w-9 rounded-full border-2 border-blue-950 bg-gray-200 text-[0.85rem] font-bold uppercase text-blue-950 min-[820px]:h-12 min-[820px]:w-12 min-[820px]:text-base"
       onClick={() => {
         onLocaleChange(other[0]);
       }}

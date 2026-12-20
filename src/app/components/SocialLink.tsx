@@ -25,7 +25,7 @@ const socialMap = new Map<SocialEnum, ISocialInfo>([
     {
       ref: "mailto:ireneclemt@gmail.com",
       svg: () => (
-        <EmailSvg className="size-14 md:size-16 m-auto min-w-[4rem]" />
+        <EmailSvg className="size-14 md:size-16 m-auto min-w-16" />
       ),
     },
   ],
@@ -34,7 +34,7 @@ const socialMap = new Map<SocialEnum, ISocialInfo>([
     {
       ref: "https://www.linkedin.com/in/irene-clemente-aracil",
       svg: () => (
-        <LinkedInSvg className="size-14 md:size-16 m-auto min-w-[4rem]" />
+        <LinkedInSvg className="size-14 md:size-16 m-auto min-w-16" />
       ),
     },
   ],
@@ -43,7 +43,7 @@ const socialMap = new Map<SocialEnum, ISocialInfo>([
     {
       ref: "https://github.com/irenecats",
       svg: () => (
-        <GithubSvg className="size-14 md:size-16 m-auto min-w-[4rem]" />
+        <GithubSvg className="size-14 md:size-16 m-auto min-w-16" />
       ),
     },
   ],
@@ -52,7 +52,7 @@ const socialMap = new Map<SocialEnum, ISocialInfo>([
 export default function SocialLink({ social, className }: Props) {
   const socialElem = socialMap.get(social);
   const classes =
-    "text-brand-blue-950 w-fit p-4 rounded-xl pointer-events-auto flex justify-center " +
+    "text-blue-950 w-fit p-4 rounded-xl pointer-events-auto flex justify-center " +
     className;
   return (
     <a

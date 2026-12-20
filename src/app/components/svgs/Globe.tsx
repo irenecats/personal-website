@@ -13,7 +13,7 @@ export default function Globe({ className }: Props) {
     >
       <mask id="a">
         <path
-          fill="var(--color-brand-gray-200)"
+          fill="var(--color-gray-200)"
           d="M1 12.5C1 5.596 6.596 0 13.5 0S26 5.596 26 12.5 20.404 25 13.5 25 1 19.404 1 12.5"
         />
       </mask>

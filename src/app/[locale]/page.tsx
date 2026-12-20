@@ -28,10 +28,10 @@ export default function Home() {
             <p>{aboutText("about3")}</p>
             <a
               href="IreneClemente-CV.pdf"
-              className="flex flex-row items-center w-fit bg-brand-gray-200 mt-10 rounded-xl text-brand-blue-950 font-extrabold cursor-pointer"
+              className="flex flex-row items-center w-fit bg-gray-200 mt-10 rounded-xl text-blue-950 font-extrabold cursor-pointer"
             >
               {aboutText("download")}
-              <ArrowDownSvg className="size-10 fill-brand-blue-950" />
+              <ArrowDownSvg className="size-10 fill-blue-950" />
             </a>
           </div>
         </div>
