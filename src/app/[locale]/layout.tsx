@@ -50,7 +50,7 @@ export default async function RootLayout({
   return (
     <html lang={locale} className={`${inter.variable} ${diphylleia.variable}`}>
       <body
-        className={`antialiased bg-[#071a45] text-[#dadfe2] overflow-x-clip`}
+        className="antialiased bg-brand-blue-950 text-brand-gray-200 overflow-x-clip"
       >
         <Providers messages={messages} locale={locale}>
           {/*<InteractiveBackground />*/}

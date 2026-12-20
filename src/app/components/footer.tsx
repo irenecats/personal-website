@@ -11,7 +11,7 @@ export default function Footer({ idElement }: Props) {
       <DecorativeFooter />
       <footer
         id={idElement}
-        className="flex flex-row justify-center gap-6 snap-end py-6 md:py-10 bg-[#dadfe2] "
+        className="flex flex-row justify-center gap-6 snap-end py-6 md:py-10 bg-brand-gray-200"
       >
         <SocialLink social={SocialEnum.EMAIL} className="social" />
         <SocialLink social={SocialEnum.LINKEDIN} className="social" />

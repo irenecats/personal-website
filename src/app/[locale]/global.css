@@ -2,6 +2,19 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-brand-blue-50: #e9ecff;
+  --color-brand-blue-100: #d9defd;
+  --color-brand-blue-150: #d6dbff;
+  --color-brand-blue-200: #b9c8f9;
+  --color-brand-blue-300: #98b1f7;
+  --color-brand-blue-900: #1c2c57;
+  --color-brand-blue-950: #071a45;
+  --color-brand-gray-200: #dadfe2;
+  --color-brand-scrollbar: #3753a1;
+  --color-brand-accent: #cd3c2f;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -38,12 +51,12 @@ h3 {
   background-color: transparent;
 }
 ::-webkit-scrollbar-track {
-  background-color: #1c2c57;
+  background-color: var(--color-brand-blue-900);
 }
 
 ::-webkit-scrollbar-thumb {
   border-radius: 100vw;
-  background-color: #3753a1;
+  background-color: var(--color-brand-scrollbar);
 }
 
 /* UTILITY */
@@ -119,12 +132,12 @@ h3 {
 }
 
 .roundButton {
-  border: 2px solid #071a45;
+  border: 2px solid var(--color-brand-blue-950);
   border-radius: 50%;
-  background-color: #dadfe2;
+  background-color: var(--color-brand-gray-200);
   width: 2.25rem;
   height: 2.25rem;
-  color: #071a45;
+  color: var(--color-brand-blue-950);
   font-weight: 700;
   font-size: 0.85rem;
   text-transform: uppercase;
